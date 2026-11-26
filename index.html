@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="三居倉庫の前のホテル、酒田グリーンホテルのデモサイトです。">
+  <title>酒田グリーンホテル | Sakata Green Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- CSS-only language switch -->
+  <input class="language-radio" type="radio" name="language" id="lang-ja" checked>
+  <input class="language-radio" type="radio" name="language" id="lang-en">
+
+  <div class="language-switch" aria-label="Select language">
+    <label for="lang-ja">日本語</label>
+    <span>/</span>
+    <label for="lang-en">English</label>
+  </div>
+
+  <div class="site">
+    <header class="header">
+      <a class="brand" href="#top" aria-label="Sakata Green Hotel home">
+        <span class="brand-mark">SG</span>
+        <span>
+          <strong>酒田グリーンホテル</strong>
+          <small>Sakata Green Hotel</small>
+        </span>
+      </a>
+
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#rooms"><span class="ja">客室</span><span class="en">Rooms</span></a>
+        <a href="#price"><span class="ja">料金</span><span class="en">Rates</span></a>
+        <a href="#access"><span class="ja">アクセス</span><span class="en">Access</span></a>
+        <a class="nav-booking" href="#reservation">
+          <span class="ja">ご予約</span><span class="en">Book now</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <span class="eyebrow">
+            <span class="ja">山居倉庫の目の前にあるホテル</span>
+            <span class="en">A hotel in front of Sankyo Soko</span>
+          </span>
+
+          <h1>
+            <span class="ja">酒田の風景と、<br>心ほどける時間。</span>
+            <span class="en">Find your calm<br>in the heart of Sakata.</span>
+          </h1>
+
+          <p>
+            <span class="ja">歴史ある山居倉庫を眺めながら、酒田の街をゆっくり楽しむ旅を。</span>
+            <span class="en">Enjoy a relaxed stay surrounded by the history and charm of Sakata.</span>
+          </p>
+
+          <a class="button button-light" href="#reservation">
+            <span class="ja">宿泊予約はこちら</span>
+            <span class="en">Make a reservation</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-caption">SAKATA, YAMAGATA · JAPAN</div>
+      </section>
+
+      <section class="intro section-wrap">
+        <div class="intro-label">
+          <span class="section-number">01</span>
+          <span class="eyebrow">
+            <span class="ja">ようこそ、酒田へ</span>
+            <span class="en">WELCOME TO SAKATA</span>
+          </span>
+        </div>
+        <div class="intro-copy">
+          <h2>
+            <span class="ja">三居倉庫の前のホテル。</span>
+            <span class="en">Stay right by Sankyo Soko.</span>
+          </h2>
+          <p>
+            <span class="ja">米どころ庄内の歴史を伝える山居倉庫。その趣ある風景のすぐそばで、旅の疲れを癒やす落ち着いたひとときをお過ごしください。</span>
+            <span class="en">Discover the story of Shonai rice country, then unwind just steps from the historic Sankyo Soko warehouses. A comfortable base for exploring Sakata awaits.</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="rooms-section section-wrap" id="rooms">
+        <div class="section-heading">
+          <div>
+            <span class="section-number">02</span>
+            <span class="eyebrow">
+              <span class="ja">客室のご案内</span>
+              <span class="en">ROOMS &amp; COMFORT</span>
+            </span>
+            <h2>
+              <span class="ja">旅に合わせた、くつろぎの客室。</span>
+              <span class="en">A restful room for every journey.</span>
+            </h2>
+          </div>
+          <p>
+            <span class="ja">シンプルで心地よい空間で、ゆっくりとお休みください。</span>
+            <span class="en">Simple, welcoming spaces designed for a peaceful night’s rest.</span>
+          </p>
+        </div>
+
+        <div class="room-grid">
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85"
+              alt="落ち着いた雰囲気のシングルルーム">
+            <div class="room-info">
+              <span class="room-tag">01 / SOLO</span>
+              <h3>
+                <span class="ja">シングルルーム</span>
+                <span class="en">Single Room</span>
+              </h3>
+              <p>
+                <span class="ja">ひとり旅やビジネスにおすすめの、機能的なお部屋。</span>
+                <span class="en">A thoughtful, practical space for solo trips and business stays.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=85"
+              alt="ゆったりとしたツインルーム">
+            <div class="room-info">
+              <span class="room-tag">02 / TOGETHER</span>
+              <h3>
+                <span class="ja">ツインルーム</span>
+                <span class="en">Twin Room</span>
+              </h3>
+              <p>
+                <span class="ja">友人やご家族との滞在に。ゆとりある落ち着いた空間。</span>
+                <span class="en">A relaxed and spacious choice for friends or family.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1611892440504-379f8e6e1d35?auto=format&fit=crop&w=1000&q=85"
+              alt="明るく快適なダブルルーム">
+            <div class="room-info">
+              <span class="room-tag">03 / DOUBLE</span>
+              <h3>
+                <span class="ja">ダブルルーム</span>
+                <span class="en">Double Room</span>
+              </h3>
+              <p>
+                <span class="ja">大きなベッドで、ふたりの旅を心地よく。</span>
+                <span class="en">Settle in and enjoy a comfortable stay for two.</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="rate-section" id="price">
+        <div class="section-wrap rate-layout">
+          <div>
+            <span class="section-number">03</span>
+            <span class="eyebrow">
+              <span class="ja">宿泊料金</span>
+              <span class="en">ROOM RATES</span>
+            </span>
+            <h2>
+              <span class="ja">わかりやすい、シンプルな料金。</span>
+              <span class="en">Simple rates, easy planning.</span>
+            </h2>
+            <p class="rate-note">
+              <span class="ja">※ 下記はデモ用の料金です。実際の料金・空室状況はホテルへご確認ください。</span>
+              <span class="en">Demo prices only. Please contact the hotel to confirm actual rates and availability.</span>
+            </p>
+          </div>
+
+          <div class="rate-table">
+            <div class="rate-row">
+              <span><span class="ja">シングル</span><span class="en">Single</span></span>
+              <strong>¥7,500 <small>/ night</small></strong>
+            </div>
+            <div class="rate-row">
+              <span><span class="ja">ツイン</span><span class="en">Twin</span></span>
+              <strong>¥12,000 <small>/ night</small></strong>
+            </div>
+            <div class="rate-row">
+              <span><span class="ja">ダブル</span><span class="en">Double</span></span>
+              <strong>¥11,000 <small>/ night</small></strong>
+            </div>
+            <p class="rate-footnote">
+              <span class="ja">料金は1室あたりの目安です。</span>
+              <span class="en">Indicative price per room.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="access-section section-wrap" id="access">
+        <div class="section-heading">
+          <div>
+            <span class="section-number">04</span>
+            <span class="eyebrow">
+              <span class="ja">アクセス</span>
+              <span class="en">FIND US</span>
+            </span>
+            <h2>
+              <span class="ja">酒田の街歩きに便利なロケーション。</span>
+              <span class="en">A convenient base for exploring Sakata.</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="access-card">
+          <div class="access-visual">
+            <div class="map-pin" aria-hidden="true">⌖</div>
+            <span class="map-title">SAKATA · YAMAGATA</span>
+            <span class="map-subtitle">
+              <span class="ja">山居倉庫 周辺</span>
+              <span class="en">Near Sankyo Soko</span>
+            </span>
+          </div>
+          <div class="access-details">
+            <div class="access-item">
+              <span class="access-icon">⌖</span>
+              <div>
+                <strong><span class="ja">所在地</span><span class="en">Location</span></strong>
+                <p>
+                  <span class="ja">山形県酒田市・山居倉庫周辺（デモ表示）</span>
+                  <span class="en">Near Sankyo Soko, Sakata, Yamagata (demo text)</span>
+                </p>
+              </div>
+            </div>
+            <div class="access-item">
+              <span class="access-icon">↗</span>
+              <div>
+                <strong><span class="ja">酒田駅から</span><span class="en">From Sakata Station</span></strong>
+                <p>
+                  <span class="ja">車で約10分（デモ用の目安）</span>
+                  <span class="en">About 10 minutes by car (demo estimate)</span>
+                </p>
+              </div>
+            </div>
+            <p class="access-note">
+              <span class="ja">※ 所在地・所要時間はデモ用の仮情報です。公開前に正しい情報へ差し替えてください。</span>
+              <span class="en">Demo information. Replace with verified address and travel details before publishing.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-section" id="reservation">
+        <div class="booking-inner">
+          <span class="eyebrow">
+            <span class="ja">酒田でお待ちしています</span>
+            <span class="en">WE LOOK FORWARD TO WELCOMING YOU</span>
+          </span>
+          <h2>
+            <span class="ja">次の旅は、酒田から。</span>
+            <span class="en">Let your next journey begin in Sakata.</span>
+          </h2>
+          <p>
+            <span class="ja">ご予約・お問い合わせは、ホテルまでお気軽にご連絡ください。</span>
+            <span class="en">For reservations and enquiries, please get in touch with the hotel.</span>
+          </p>
+          <!-- Replace the demo email address with the hotel's real address. -->
+          <a class="button button-dark" href="mailto:info@example.com?subject=Sakata%20Green%20Hotel%20Reservation">
+            <span class="ja">予約について問い合わせる</span>
+            <span class="en">Enquire about a booking</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <small class="email-note">Demo email: info@example.com — replace before publishing.</small>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand brand-footer" href="#top">
+        <span class="brand-mark">SG</span>
+        <span>
+          <strong>酒田グリーンホテル</strong>
+          <small>Sakata Green Hotel</small>
+        </span>
+      </a>
+      <p>© Sakata Green Hotel · Demo Website</p>
+      <a href="#top" class="back-top"><span class="ja">ページ上部へ ↑</span><span class="en">BACK TO TOP ↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>
